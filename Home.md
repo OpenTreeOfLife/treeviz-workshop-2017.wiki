@@ -1,12 +1,14 @@
 ## What
 
-A meeting of phylogenetic biologists and software developers, to present, discuss, and implement ideas about interoperability across tree viewers
+A meeting of phylogenetic biologists and software developers, to present, discuss, and implement ideas about interoperability across tree viewers, and a phylogenetic visualization grammar.
 
 ## Why
 
-Producing visualizations of phylogenetic trees and associated analyses (annotations, decorations, etc.) is currently done using idiosyncratic methods that
+Producing visualizations of phylogenetic trees and associated annotations, decorations, etc. is currently done using idiosyncratic methods that include dedicated GUI applications (e.g. FigTree, Mesquite), scriptable tools based on R and Python (e.g. ggtree, ETE2, Ivy), and an expanding set of browser-based services (Evolview, itol, Open Tree Illustrator).
 
-Standards or conventions for serializing 
+For the most part, these various tools are unable to communicate with one another -- for example, you can't save a chronogram showing BEAST node-age error bars from FigTree, and open it in another tool to add additional decorations, like boxes, bars, or labels highlighting particular clades of interest.
+
+Also, the final rendered image, while informative visually, is stripped of the data upon which it is based. For example, there is currently no way of saving a tree figure that preserves the information that the numbers above the branches are bootstrap values.
 
 ## Who
 
