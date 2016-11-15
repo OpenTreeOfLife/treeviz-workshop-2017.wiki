@@ -25,7 +25,12 @@ Also, the final rendered image, while informative visually, is stripped of the d
 * Karen Cranston?
 * Brian O'Meara?
 * Evolview?
-
+* David and/or Wayne Maddison?
+* Stamatakis?
+* RevBayes?
+* Jeet Sukumaran?
+* Liam Revell?
+* Rabosky?
 
 ## When
 
