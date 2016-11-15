@@ -14,7 +14,18 @@ Also, the final rendered image, while informative visually, is stripped of the d
 
 * Richard Ree (organizer)
 * Jim Allman
-* 
+* Arlin Stoltzfus
+* Daisie Huang
+* Mike Alfaro
+* Jaime Huertas
+* Rutger Vos?
+* Dail Laughinghouse?
+* Luke Harmon?
+* Curt Lisle?
+* Karen Cranston?
+* Brian O'Meara?
+* Evolview?
+
 
 ## When
 
