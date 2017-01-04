@@ -18,7 +18,9 @@ Also, the final rendered image, while informative visually, is stripped of the d
 * Daisie Huang
 * Mike Alfaro
 * Jaime Huertas
-* Rutger Vos?
+* Rutger Vos
+* Nico Franz
+* Scott Chamberlain
 * Dail Laughinghouse?
 * Luke Harmon?
 * Curt Lisle?
