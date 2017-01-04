@@ -28,11 +28,11 @@ Also, the final rendered image, while informative visually, is stripped of the d
 * Brian O'Meara?
 * Evolview?
 * David and/or Wayne Maddison?
-* Stamatakis?
-* RevBayes?
+* Alexis Stamatakis?
+* RevBayes -- Sebastian Hohna?
 * Jeet Sukumaran?
 * Liam Revell?
-* Rabosky?
+* Dan Rabosky?
 
 ## When
 
