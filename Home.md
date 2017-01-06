@@ -22,10 +22,10 @@ Also, the final rendered image, while informative visually, is stripped of the d
 * Nico Franz
 * Scott Chamberlain
 * Dail Laughinghouse?
-* Luke Harmon?
+* Luke Harmon (Arbor)?
 * Curt Lisle?
-* Karen Cranston?
-* Brian O'Meara?
+* Karen Cranston (Open Tree)?
+* Brian O'Meara (Phylotastic)?
 * Evolview?
 * David and/or Wayne Maddison?
 * Alexis Stamatakis?
@@ -33,6 +33,8 @@ Also, the final rendered image, while informative visually, is stripped of the d
 * Jeet Sukumaran?
 * Liam Revell?
 * Dan Rabosky?
+* Ben Stover (TreeGraph2)?
+* James Rosindell?
 
 ## When
 
