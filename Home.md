@@ -10,6 +10,18 @@ For the most part, these various tools are unable to communicate with one anothe
 
 Also, the final rendered image, while informative visually, is stripped of the data upon which it is based. For example, there is currently no way of saving a tree figure that preserves the information that the numbers above the branches are bootstrap values.
 
+### Expected outcomes
+
+(I'm just spitballing here. Edit or remove at will. --RAV)
+
+- A simple vocabulary of tree viz terms that can be embedded in tree data and visualized by tree viewers. This vocabulary
+includes an explanation of what each term means, a description of how it should be visualized, any prior art (e.g. whether and how this term occurs in PhyloXML, FigTree, NHX, etc.). Examples: `bootstrap`, `posterior`, `duplication`, `speciation`,
+`extinction`, and maybe also: `image`, `color`, `weight`, `font` (family? face? style? weight?), etc. This vocabulary can potentially be used on the semantic web (i.e. it has a namespace) but also in flat text file formats that allow key/value annotations to be embedded.
+- A library of visual examples of the terms of the vocabulary. These would be publication-quality, vector images produced by a compliant viewer (i.e. not faked using Illustrator).
+- A library of example data files that demonstrate how the terms of the vocabulary can be embedded in different data formats, possibly with the aid of additional files (e.g. stylesheets).
+- One or more reference implementations, i.e. updated code bases of popular tree viewers that can consume the example data files and display them.
+- A small manuscript-in-prep that discusses our work and that includes a call to action for tree viz developers to accommodate these terms and promote tree viz interoperability.
+
 ## Who
 
 * Richard Ree (organizer)
