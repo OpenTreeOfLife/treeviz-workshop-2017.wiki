@@ -8,7 +8,7 @@ A catalysis meeting of phylogenetic biologists and software developers, to prese
 
 ### Summary
 
-Tools for visualizing trees are proliferating, but the dominant paradigm remains the production of a visualization graphic, not a serialized data object that preserves the tree, annotation data, and styling/formatting directives. We propose a catalysis meeting of developers and users to brainstorm ways to achieve greater portability and transparency in this process.
+Tools for visualizing trees are proliferating, but the dominant paradigm remains the production of a visualization graphic, not a serialized data object that preserves the tree, annotation data, and styling/formatting directives. We are planning a catalysis meeting of developers and users to brainstorm ways to achieve greater portability and transparency in this process.
 
 ### Background
 
