@@ -1,4 +1,6 @@
-# Principles as applied to visualizing data/annotations on phylogenies
+## Principles as applied to visualizing data/annotations on phylogenies
+
+(Rick's thoughts)
 
 "Figure" = rendering of one or more trees and data associated with the component nodes and internodes.
 
