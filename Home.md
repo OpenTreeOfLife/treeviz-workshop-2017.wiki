@@ -34,33 +34,7 @@ includes an explanation of what each term means, a description of how it should 
 
 ## Who
 
-Names in the form of a question have not yet been confirmed. If you are reading this and would like an invitation, please contact [Richard Ree](mailto:rree@fieldmuseum.org).
-
-* Richard Ree (organizer)
-* Jim Allman
-* Arlin Stoltzfus
-* Daisie Huang
-* Mike Alfaro
-* Jaime Huertas
-* Rutger Vos
-* Nico Franz
-* Scott Chamberlain
-* Dail Laughinghouse?
-* Luke Harmon (Arbor)?
-* Curt Lisle?
-* Karen Cranston (Open Tree)?
-* Brian O'Meara (Phylotastic)?
-* Evolview?
-* David and/or Wayne Maddison?
-* Alexis Stamatakis?
-* RevBayes -- Sebastian Hohna?
-* Jeet Sukumaran?
-* Liam Revell?
-* Dan Rabosky?
-* Ben Stover (TreeGraph2)?
-* James Rosindell?
-* Mark Westneat (Futurephy)?
-* Damien M. de Vienne (Lifemap)?
+If you would like to attend, please contact [Richard Ree](mailto:rree@fieldmuseum.org).
 
 ## When
 
