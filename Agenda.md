@@ -20,6 +20,7 @@ Please keep these brief (10 min) and include some discussion of the following:
 * others?
 
 ### Associating stylistic directives with tree parts and data
+* Nexus
 * NexSS
 * tidy data conventions
 * others?
