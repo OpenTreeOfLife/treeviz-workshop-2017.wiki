@@ -29,7 +29,8 @@ Please keep these brief (10 min) and include some discussion of the following:
 ## User perspectives
 * What are the pain points in producing, using, and re-using visualizations?
 
-## Incentives for developers to support reusability/interoperability via common standards/formats/conventions
+## Developer perspectives
+* Incentives for developers to support reusability/interoperability via common standards/formats/conventions
 
 
 
