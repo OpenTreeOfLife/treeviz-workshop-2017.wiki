@@ -1,5 +1,3 @@
-# Day 1 - Thursday May 4
-
 ## Welcome/Introductory remarks
 * Why are we here?
 * What do we want to achieve? (Recognizing that this may evolve)
