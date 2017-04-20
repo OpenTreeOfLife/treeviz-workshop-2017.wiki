@@ -14,7 +14,8 @@ Please keep these brief (10 min) and include some discussion of the following:
 ## Design patterns for tree visualization workflows
 
 ### Associating data with tree parts
-* NexML
+* Nexus, NexML
+* Newick extensions
 * tidy data conventions
 * others?
 
@@ -27,10 +28,12 @@ Please keep these brief (10 min) and include some discussion of the following:
 * Do we need a tree visualization grammar like Vega?
 
 ## User perspectives
-* What are the pain points in producing, using, and re-using visualizations?
+* What are the pain points in producing visualizations?
+* What are the benefits of re-usable workflows?
 
 ## Developer perspectives
 * Incentives for developers to support reusability/interoperability via common standards/formats/conventions
 
+## Outcomes/Next steps
 
 
