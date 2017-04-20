@@ -1,25 +1,36 @@
-# Day 1 (rough notes - WORK IN PROGRESS)
+# Day 1 - Thursday May 4
 
-  * lightning talks - targeted demo: how does your system deal with serialization, interop
-  * summary - problems
-    * people are making figures by hand - how?
-    * phylotastic - producing large numbers of trees, no standard for displaying
-    * parts of trees and values; styling directives
-  * summary - solutions
-  * opentree talk
-  * what's missing from treeviewers?
-  * why should devs of treeviewers care about this?
-  * basic set of features - common goal
-  * what are problems that you (developers) would most like to solve? what about users?
-  * users that need to recreate trees, users that create trees
-  * serialization proposals
+## Welcome/Introductory remarks
+* Why are we here?
+* What do we want to achieve? (Recognizing that this may evolve)
 
-  * do we need a tree viz grammar?
+## Lightning talks/demos of tree viewers
 
-* Discussion/feedback from participants
+Please keep these brief (10 min) and include some discussion of the following:
 
-# Day 2 - unmeeting?
+* How are visualizations persisted across sessions?
+* How are annotation data associated (interactively or via input files) with corresponding tree nodes/edges?
+* How are annotation data associated with visual style directives (color, line thickness, font size, etc.)?
+* Can the visualization be downloaded/saved/serialized in a format that maintains integrity of the input tree(s), annotation data, and visual style directives?
 
-* 
+## Design patterns for tree visualization workflows
 
-* Breakout groups
+### Associating data with tree parts
+* NexML
+* tidy data conventions
+* others?
+
+### Associating stylistic directives with tree parts and data
+* NexSS
+* tidy data conventions
+* others?
+
+### Do we need a tree visualization grammar like Vega?
+
+## User perspectives
+* What are the pain points in producing, using, and re-using visualizations?
+
+## Incentives for developers to support reusability/interoperability via common standards/formats/conventions
+
+
+
