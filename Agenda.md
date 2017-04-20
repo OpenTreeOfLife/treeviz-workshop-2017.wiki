@@ -23,7 +23,8 @@ Please keep these brief (10 min) and include some discussion of the following:
 * tidy data conventions
 * others?
 
-### Do we need a tree visualization grammar like Vega?
+### Serialization
+* Do we need a tree visualization grammar like Vega?
 
 ## User perspectives
 * What are the pain points in producing, using, and re-using visualizations?
