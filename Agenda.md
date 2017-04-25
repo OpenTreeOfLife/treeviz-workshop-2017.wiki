@@ -14,6 +14,7 @@ Please keep these brief (10 min) and include some discussion of the following:
 ## User perspectives - what problems are we trying to solve?
 * What are the pain points in producing visualizations?
 * What are the benefits of re-usable workflows?
+* Interactivity
 * Publication needs - for journals/publishers, peer review
   * provenance - how to refer to/reference input data
 ### Outcomes
@@ -35,7 +36,9 @@ Please keep these brief (10 min) and include some discussion of the following:
 * language/library API
 * others?
 
+
 ### Serialization
+* Do we need "standards"?
 * Do we need a tree visualization grammar like Vega?
 
 ## Developer perspectives
