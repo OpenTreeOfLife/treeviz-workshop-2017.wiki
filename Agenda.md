@@ -17,6 +17,7 @@ Please keep these brief (10 min) and include some discussion of the following:
 * Interactivity
 * Publication needs - for journals/publishers, peer review
   * provenance - how to refer to/reference input data
+* Templates?
 ### Outcomes
 * triaged list
 
