@@ -37,14 +37,14 @@ Please keep these brief (10 min) and include some discussion of the following:
 * language/library API
 * others?
 
-
 ### Serialization
-* Do we need "standards"?
+* Do we need standards or conventions?
 * Do we need a tree visualization grammar like Vega?
+
+## Futurephy State of the Tree interlude
 
 ## Developer perspectives
 * Incentives for developers to support reusability/interoperability via common standards/formats/conventions
 
 ## Outcomes/Next steps
-
 
