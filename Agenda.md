@@ -19,7 +19,8 @@ Please keep these brief (10 min) and include some discussion of the following:
 
 
 
-## User perspectives - what problems are we trying to solve?
+## User perspectives - what problems are we trying to solve? (1:00)
+Facilitator: Daisie
 * What are the pain points in producing visualizations?
 * What are the benefits of re-usable workflows?
 * Interactivity
