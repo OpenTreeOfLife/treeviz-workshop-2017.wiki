@@ -5,6 +5,7 @@ Meet at 9:30 am at the **East Door of the Field Museum**. [Click here](https://g
 ## Welcome/Introductory remarks (10 am)
 * Why are we here?
 * What do we want to achieve? (Recognizing that this may evolve)
+  * potential for hacking on Day 2
 
 ## Lightning talks/demos of tree viewers (10:15)
 
@@ -35,14 +36,15 @@ Arlin; Mike Alfaro; David Maddison?
 ### Outcomes
 * triaged list
 
-## Design patterns for tree visualization workflows (3:00)
+## Design patterns for tree visualization workflows (3:00 - and Friday morning)
 
 Facilitator: Arlin
 
 Note taker: Rick
 
 ### Associating data with tree parts
-* Nexus, NexML
+* Nexus
+* NexML (Jeet)
 * Newick extensions
 * tidy data conventions
 * language/library API
@@ -50,8 +52,8 @@ Note taker: Rick
 
 ### Associating stylistic directives with tree parts and data
 * Nexus
-* NexSS
-* tidy data conventions
+* NexSS (Daisie)
+* tidy data conventions (Jim)
 * language/library API
 * others?
 
@@ -59,10 +61,20 @@ Note taker: Rick
 * Do we need standards or conventions?
 * Do we need a tree visualization grammar like Vega?
 
+## Friday May 5
+
 ## Futurephy State of the Tree interlude
 
 ## Developer perspectives
+
+Facilitator: Rick
+
+Note taker: Jim
+
 * Incentives for developers to support reusability/interoperability via common standards/formats/conventions
 
 ## Outcomes/Next steps
 
+Facilitator: Arlin
+
+Note taker: Daisie
