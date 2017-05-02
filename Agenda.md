@@ -22,17 +22,24 @@ Please keep these brief (10 min) and include some discussion of the following:
 ## User perspectives - what problems are we trying to solve? (1:00)
 Facilitator: Daisie
 
-Mike Alfaro; David Maddison?
+Note taker: Jim Allman
+
+Arlin; Mike Alfaro; David Maddison?
 * What are the pain points in producing visualizations?
 * What are the benefits of re-usable workflows?
 * Interactivity
 * Publication needs - for journals/publishers, peer review
   * provenance - how to refer to/reference input data
 * Templates?
+* Results of survey
 ### Outcomes
 * triaged list
 
-## Design patterns for tree visualization workflows
+## Design patterns for tree visualization workflows (3:00)
+
+Facilitator: Arlin
+
+Note taker: Rick
 
 ### Associating data with tree parts
 * Nexus, NexML
