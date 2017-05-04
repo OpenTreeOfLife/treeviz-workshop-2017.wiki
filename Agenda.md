@@ -5,11 +5,11 @@ Meet at 9:30 am at the **East Door of the Field Museum**. [Click here](https://g
 ## Welcome/Introductory remarks (10 am)
 * Why are we here?
 * What do we want to achieve? (Recognizing that this may evolve)
-  * potential for hacking on Day 2
+  * potential for hacking on Day 2...
 
 ## Lightning talks/demos of tree viewers (10:15)
 
-Scheduled: Guangchuang Yu (ggtree), Tim Vaughan (Icytree), David Dylus (phylo.io), Liam Revell (phytools), Jaime Huerta Cepas (ETE), Lucas Czech (tree and data storage), Damien De Vienne (Lifemap, RecPhyloXML), Jim Allman (Tree Illustrator)
+Scheduled: Guangchuang Yu (ggtree), Tim Vaughan (Icytree), David Dylus (phylo.io), Liam Revell (phytools), Jaime Huerta Cepas (ETE), Lucas Czech (tree and data storage), Damien De Vienne (Lifemap, RecPhyloXML), Jim Allman (Tree Illustrator), David Maddison
 
 Please keep these brief (10 min) and include some discussion of the following:
 
