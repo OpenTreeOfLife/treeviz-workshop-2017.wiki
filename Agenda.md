@@ -2,6 +2,8 @@
 
 Meet at 9:30 am at the **East Door of the Field Museum**. [Click here](https://goo.gl/lH1bP6) for walking directions from the Essex Inn. There will be coffee and light breakfast items.
 
+[Google Doc](https://docs.google.com/document/d/12jKQVXm2kCP8rCSUdpZ0De8dBS4GeAe0x4MEFT2TUQM/edit)
+
 ## Welcome/Introductory remarks (10 am)
 * Why are we here?
 * What do we want to achieve? (Recognizing that this may evolve)
